@@ -1,0 +1,336 @@
+{
+  "boundary_checks": [
+    "available",
+    "available",
+    "unavailable",
+    "unavailable",
+    "unavailable",
+    "unavailable"
+  ],
+  "counts": {
+    "nominal": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2202,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2114,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2267,
+        "unavailable": 0
+      }
+    },
+    "noiseless": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2199,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2116,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2116,
+        "unavailable": 0
+      }
+    },
+    "mismatch": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2202,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2114,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2267,
+        "unavailable": 0
+      }
+    },
+    "high_noise": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2195,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2118,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2474,
+        "unavailable": 0
+      }
+    },
+    "gain65_unmodeled": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2202,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2114,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2267,
+        "unavailable": 0
+      }
+    },
+    "gain65_matched": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2121,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2093,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2224,
+        "unavailable": 0
+      }
+    },
+    "gain195_unmodeled": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2202,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2114,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2267,
+        "unavailable": 0
+      }
+    },
+    "gain195_matched": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2280,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2163,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2312,
+        "unavailable": 0
+      }
+    },
+    "gamma24_unmodeled": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2202,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2114,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2267,
+        "unavailable": 0
+      }
+    },
+    "gamma24_matched": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2291,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2168,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2324,
+        "unavailable": 0
+      }
+    },
+    "gamma32_unmodeled": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2202,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2114,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2267,
+        "unavailable": 0
+      }
+    },
+    "gamma32_matched": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2144,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2094,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2231,
+        "unavailable": 0
+      }
+    },
+    "exponent0_unmodeled": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2202,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2114,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2267,
+        "unavailable": 0
+      }
+    },
+    "exponent0_matched": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2098,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2090,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2222,
+        "unavailable": 0
+      }
+    },
+    "exponent28_unmodeled": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2202,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2114,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2267,
+        "unavailable": 0
+      }
+    },
+    "exponent28_matched": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2355,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2244,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2406,
+        "unavailable": 0
+      }
+    },
+    "floor0_unmodeled": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2202,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2114,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2267,
+        "unavailable": 0
+      }
+    },
+    "floor0_matched": {
+      "Fixed capability": {
+        "calls": 2000,
+        "unavailable": 0
+      },
+      "Scalar health": {
+        "calls": 2164,
+        "unavailable": 0
+      },
+      "Physical point": {
+        "calls": 2097,
+        "unavailable": 0
+      },
+      "Physical envelope": {
+        "calls": 2240,
+        "unavailable": 0
+      }
+    }
+  }
+}

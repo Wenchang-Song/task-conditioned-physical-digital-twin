@@ -1,0 +1,212 @@
+{
+  "qualified_per_requested": 0.7083333333333334,
+  "accepted_per_requested": 0.7083333333333334,
+  "violations_per_accepted": 0.0,
+  "violations_per_requested": 0.0,
+  "total_tardiness_min": 0.0,
+  "makespan_min": 82.96890512917655,
+  "accepted": 17,
+  "qualified": 17,
+  "capability_calls": 29,
+  "unavailable": 0,
+  "traces": [
+    {
+      "job": 0,
+      "machine": 0,
+      "rpm": 15000.0,
+      "predicted_um": 1.9881765589280425,
+      "actual_um": 1.533639960385587,
+      "limit_um": 2.0,
+      "qualified": true,
+      "finish_min": 8.57433346152216
+    },
+    {
+      "job": 1,
+      "status": "deferred"
+    },
+    {
+      "job": 2,
+      "status": "deferred"
+    },
+    {
+      "job": 3,
+      "status": "deferred"
+    },
+    {
+      "job": 4,
+      "status": "deferred"
+    },
+    {
+      "job": 5,
+      "status": "deferred"
+    },
+    {
+      "job": 6,
+      "machine": 0,
+      "rpm": 15000.0,
+      "predicted_um": 1.8758497352525692,
+      "actual_um": 1.8395088746816879,
+      "limit_um": 12.0,
+      "qualified": true,
+      "finish_min": 24.551999367827747
+    },
+    {
+      "job": 7,
+      "machine": 1,
+      "rpm": 15000.0,
+      "predicted_um": 3.9660161091761705,
+      "actual_um": 1.4938299078073118,
+      "limit_um": 12.0,
+      "qualified": true,
+      "finish_min": 28.969392083133442
+    },
+    {
+      "job": 8,
+      "machine": 0,
+      "rpm": 15000.0,
+      "predicted_um": 3.7492829722264087,
+      "actual_um": 1.8605636599190218,
+      "limit_um": 4.0,
+      "qualified": true,
+      "finish_min": 31.631358800636487
+    },
+    {
+      "job": 9,
+      "machine": 1,
+      "rpm": 15000.0,
+      "predicted_um": 3.9340464533118196,
+      "actual_um": 1.713260931510279,
+      "limit_um": 8.0,
+      "qualified": true,
+      "finish_min": 36.74078616985449
+    },
+    {
+      "job": 10,
+      "machine": 0,
+      "rpm": 15000.0,
+      "predicted_um": 1.8348265056851036,
+      "actual_um": 1.678656801123093,
+      "limit_um": 2.0,
+      "qualified": true,
+      "finish_min": 40.40341150301439
+    },
+    {
+      "job": 11,
+      "machine": 1,
+      "rpm": 15000.0,
+      "predicted_um": 2.3285140186142197,
+      "actual_um": 1.2157359991241496,
+      "limit_um": 8.0,
+      "qualified": true,
+      "finish_min": 42.819280269044185
+    },
+    {
+      "job": 12,
+      "status": "deferred"
+    },
+    {
+      "job": 13,
+      "machine": 0,
+      "rpm": 15000.0,
+      "predicted_um": 2.3564034754904535,
+      "actual_um": 1.6307523242885344,
+      "limit_um": 12.0,
+      "qualified": true,
+      "finish_min": 49.678781182828914
+    },
+    {
+      "job": 14,
+      "machine": 1,
+      "rpm": 15000.0,
+      "predicted_um": 2.6913557851606567,
+      "actual_um": 1.9761922714908817,
+      "limit_um": 12.0,
+      "qualified": true,
+      "finish_min": 49.10037504340436
+    },
+    {
+      "job": 15,
+      "machine": 1,
+      "rpm": 15000.0,
+      "predicted_um": 4.32395400667597,
+      "actual_um": 2.4129508826211343,
+      "limit_um": 8.0,
+      "qualified": true,
+      "finish_min": 55.972218590817505
+    },
+    {
+      "job": 16,
+      "machine": 0,
+      "rpm": 15000.0,
+      "predicted_um": 1.935826179651653,
+      "actual_um": 1.768322877609427,
+      "limit_um": 12.0,
+      "qualified": true,
+      "finish_min": 57.50828934978869
+    },
+    {
+      "job": 17,
+      "machine": 1,
+      "rpm": 15000.0,
+      "predicted_um": 2.0437166937764797,
+      "actual_um": 1.1876350437181857,
+      "limit_um": 8.0,
+      "qualified": true,
+      "finish_min": 64.57620907019134
+    },
+    {
+      "job": 18,
+      "machine": 0,
+      "rpm": 15000.0,
+      "predicted_um": 1.9778812512296442,
+      "actual_um": 1.782470234190762,
+      "limit_um": 4.0,
+      "qualified": true,
+      "finish_min": 66.93395920298885
+    },
+    {
+      "job": 19,
+      "machine": 1,
+      "rpm": 15000.0,
+      "predicted_um": 2.2620065015002155,
+      "actual_um": 1.3700192771178752,
+      "limit_um": 8.0,
+      "qualified": true,
+      "finish_min": 71.59866983896717
+    },
+    {
+      "job": 20,
+      "status": "deferred"
+    },
+    {
+      "job": 21,
+      "machine": 0,
+      "rpm": 15000.0,
+      "predicted_um": 2.2158249293322227,
+      "actual_um": 1.7213118478667373,
+      "limit_um": 4.0,
+      "qualified": true,
+      "finish_min": 74.81228546078466
+    },
+    {
+      "job": 22,
+      "machine": 1,
+      "rpm": 15000.0,
+      "predicted_um": 2.808300649172518,
+      "actual_um": 2.3480371060312977,
+      "limit_um": 8.0,
+      "qualified": true,
+      "finish_min": 76.63989098913694
+    },
+    {
+      "job": 23,
+      "machine": 0,
+      "rpm": 15000.0,
+      "predicted_um": 2.9658633232814164,
+      "actual_um": 1.8099990058906756,
+      "limit_um": 8.0,
+      "qualified": true,
+      "finish_min": 82.96890512917655
+    }
+  ]
+}

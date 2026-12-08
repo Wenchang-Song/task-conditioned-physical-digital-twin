@@ -1,0 +1,170 @@
+[
+  {
+    "scenario": "nominal",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {},
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "noiseless",
+    "noise": 0.0,
+    "mismatch": 0.0,
+    "truth_model": {},
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "mismatch",
+    "noise": 0.04,
+    "mismatch": 0.15,
+    "truth_model": {},
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "high_noise",
+    "noise": 0.08,
+    "mismatch": 0.0,
+    "truth_model": {},
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "gain65_unmodeled",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "gain": 65.0
+    },
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "gain65_matched",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "gain": 65.0
+    },
+    "evaluator_model": {
+      "gain": 65.0
+    }
+  },
+  {
+    "scenario": "gain195_unmodeled",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "gain": 195.0
+    },
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "gain195_matched",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "gain": 195.0
+    },
+    "evaluator_model": {
+      "gain": 195.0
+    }
+  },
+  {
+    "scenario": "gamma24_unmodeled",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "gamma": 2.4
+    },
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "gamma24_matched",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "gamma": 2.4
+    },
+    "evaluator_model": {
+      "gamma": 2.4
+    }
+  },
+  {
+    "scenario": "gamma32_unmodeled",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "gamma": 3.2
+    },
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "gamma32_matched",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "gamma": 3.2
+    },
+    "evaluator_model": {
+      "gamma": 3.2
+    }
+  },
+  {
+    "scenario": "exponent0_unmodeled",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "exponent": 0.0
+    },
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "exponent0_matched",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "exponent": 0.0
+    },
+    "evaluator_model": {
+      "exponent": 0.0
+    }
+  },
+  {
+    "scenario": "exponent28_unmodeled",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "exponent": 2.8
+    },
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "exponent28_matched",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "exponent": 2.8
+    },
+    "evaluator_model": {
+      "exponent": 2.8
+    }
+  },
+  {
+    "scenario": "floor0_unmodeled",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "floor": 0.0
+    },
+    "evaluator_model": {}
+  },
+  {
+    "scenario": "floor0_matched",
+    "noise": 0.04,
+    "mismatch": 0.0,
+    "truth_model": {
+      "floor": 0.0
+    },
+    "evaluator_model": {
+      "floor": 0.0
+    }
+  }
+]

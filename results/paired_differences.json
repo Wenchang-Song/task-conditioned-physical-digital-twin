@@ -1,0 +1,32 @@
+{
+  "Fixed capability": {
+    "qualified_per_requested": {
+      "mean": -0.1328125,
+      "ci95": 0.02065274247117124
+    },
+    "violations_per_requested": {
+      "mean": -0.209375,
+      "ci95": 0.03495676170634765
+    }
+  },
+  "Scalar health": {
+    "qualified_per_requested": {
+      "mean": -0.022395833333333337,
+      "ci95": 0.026428856944378576
+    },
+    "violations_per_requested": {
+      "mean": -0.021354166666666667,
+      "ci95": 0.010168845038378593
+    }
+  },
+  "Physical point": {
+    "qualified_per_requested": {
+      "mean": -0.10572916666666665,
+      "ci95": 0.015507669707345125
+    },
+    "violations_per_requested": {
+      "mean": -0.02708333333333333,
+      "ci95": 0.0072784373661016295
+    }
+  }
+}

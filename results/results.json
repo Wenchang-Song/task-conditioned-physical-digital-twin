@@ -1,0 +1,1910 @@
+{
+  "nominal": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.7895833333333334,
+        "ci95": 0.035255109304432895
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.2104166666666667,
+        "ci95": 0.035255109304432895
+      },
+      "violations_per_requested": {
+        "mean": 0.2104166666666667,
+        "ci95": 0.035255109304432895
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6791666666666666,
+        "ci95": 0.030522313780859914
+      },
+      "accepted_per_requested": {
+        "mean": 0.7015625,
+        "ci95": 0.029144316990802995
+      },
+      "violations_per_accepted": {
+        "mean": 0.03194152940282972,
+        "ci95": 0.014962631534620052
+      },
+      "violations_per_requested": {
+        "mean": 0.02239583333333333,
+        "ci95": 0.010266959818527594
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.45255689195747,
+        "ci95": 0.9457876533596904
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7625,
+        "ci95": 0.035180197169077
+      },
+      "accepted_per_requested": {
+        "mean": 0.790625,
+        "ci95": 0.032871964986940956
+      },
+      "violations_per_accepted": {
+        "mean": 0.03888444757473648,
+        "ci95": 0.01010632315559404
+      },
+      "violations_per_requested": {
+        "mean": 0.028125,
+        "ci95": 0.007231162478789659
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.56798594468205,
+        "ci95": 1.3198854141954721
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6567708333333334,
+        "ci95": 0.03825113002832848
+      },
+      "accepted_per_requested": {
+        "mean": 0.6578125,
+        "ci95": 0.03793114428649512
+      },
+      "violations_per_accepted": {
+        "mean": 0.002430555555555555,
+        "ci95": 0.003382039477289044
+      },
+      "violations_per_requested": {
+        "mean": 0.0010416666666666667,
+        "ci95": 0.0014345100532331598
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.31370199217457,
+        "ci95": 1.0224636028370395
+      }
+    }
+  },
+  "noiseless": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.7895833333333334,
+        "ci95": 0.035255109304432895
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.2104166666666667,
+        "ci95": 0.035255109304432895
+      },
+      "violations_per_requested": {
+        "mean": 0.2104166666666667,
+        "ci95": 0.035255109304432895
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6786458333333334,
+        "ci95": 0.030824853346233572
+      },
+      "accepted_per_requested": {
+        "mean": 0.7,
+        "ci95": 0.029359195781456543
+      },
+      "violations_per_accepted": {
+        "mean": 0.030678001264301574,
+        "ci95": 0.015491747537711813
+      },
+      "violations_per_requested": {
+        "mean": 0.021354166666666667,
+        "ci95": 0.010675126595938373
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.56927705353151,
+        "ci95": 1.011186409718489
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7927083333333333,
+        "ci95": 0.03254935091907617
+      },
+      "accepted_per_requested": {
+        "mean": 0.7927083333333333,
+        "ci95": 0.03254935091907617
+      },
+      "violations_per_accepted": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "violations_per_requested": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.33096208681135,
+        "ci95": 1.403962113141865
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.7927083333333333,
+        "ci95": 0.03254935091907617
+      },
+      "accepted_per_requested": {
+        "mean": 0.7927083333333333,
+        "ci95": 0.03254935091907617
+      },
+      "violations_per_accepted": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "violations_per_requested": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.33096208681135,
+        "ci95": 1.403962113141865
+      }
+    }
+  },
+  "mismatch": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.7786458333333334,
+        "ci95": 0.023542006807407947
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.22135416666666669,
+        "ci95": 0.023542006807407947
+      },
+      "violations_per_requested": {
+        "mean": 0.22135416666666669,
+        "ci95": 0.023542006807407947
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.665625,
+        "ci95": 0.026390146862828014
+      },
+      "accepted_per_requested": {
+        "mean": 0.7015625,
+        "ci95": 0.029144316990802995
+      },
+      "violations_per_accepted": {
+        "mean": 0.0468276566466094,
+        "ci95": 0.01622188633446641
+      },
+      "violations_per_requested": {
+        "mean": 0.0359375,
+        "ci95": 0.012475670547793758
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.45255689195747,
+        "ci95": 0.9457876533596904
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.6838541666666667,
+        "ci95": 0.0262586080881182
+      },
+      "accepted_per_requested": {
+        "mean": 0.790625,
+        "ci95": 0.032871964986940956
+      },
+      "violations_per_accepted": {
+        "mean": 0.1252944662756927,
+        "ci95": 0.023343002609909614
+      },
+      "violations_per_requested": {
+        "mean": 0.10677083333333334,
+        "ci95": 0.021343764833051213
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.56798594468205,
+        "ci95": 1.3198854141954721
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.5958333333333334,
+        "ci95": 0.03323671916274581
+      },
+      "accepted_per_requested": {
+        "mean": 0.6578125,
+        "ci95": 0.03793114428649512
+      },
+      "violations_per_accepted": {
+        "mean": 0.08881043020755212,
+        "ci95": 0.023665904646149937
+      },
+      "violations_per_requested": {
+        "mean": 0.06197916666666666,
+        "ci95": 0.014743708095384238
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.31370199217457,
+        "ci95": 1.0224636028370395
+      }
+    }
+  },
+  "high_noise": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.7895833333333334,
+        "ci95": 0.035255109304432895
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.2104166666666667,
+        "ci95": 0.035255109304432895
+      },
+      "violations_per_requested": {
+        "mean": 0.2104166666666667,
+        "ci95": 0.035255109304432895
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6848958333333334,
+        "ci95": 0.030744295603529002
+      },
+      "accepted_per_requested": {
+        "mean": 0.709375,
+        "ci95": 0.029343915534021554
+      },
+      "violations_per_accepted": {
+        "mean": 0.03462910383885195,
+        "ci95": 0.015075057082647702
+      },
+      "violations_per_requested": {
+        "mean": 0.024479166666666663,
+        "ci95": 0.01044528531749727
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.67413953953539,
+        "ci95": 0.9649469825004566
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7286458333333334,
+        "ci95": 0.035733596771766296
+      },
+      "accepted_per_requested": {
+        "mean": 0.7739583333333334,
+        "ci95": 0.030844746077471362
+      },
+      "violations_per_accepted": {
+        "mean": 0.06527404399781654,
+        "ci95": 0.01465937786881983
+      },
+      "violations_per_requested": {
+        "mean": 0.0453125,
+        "ci95": 0.009436813040263736
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 79.56597462863435,
+        "ci95": 1.108516853604369
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.5166666666666667,
+        "ci95": 0.03566283399494965
+      },
+      "accepted_per_requested": {
+        "mean": 0.5192708333333333,
+        "ci95": 0.035316231926320066
+      },
+      "violations_per_accepted": {
+        "mean": 0.006404220779220779,
+        "ci95": 0.005771888514217051
+      },
+      "violations_per_requested": {
+        "mean": 0.0026041666666666665,
+        "ci95": 0.002224113421479079
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 74.82247049402972,
+        "ci95": 0.8053377747378715
+      }
+    }
+  },
+  "gain65_unmodeled": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.8244791666666667,
+        "ci95": 0.03613592305076781
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.17552083333333335,
+        "ci95": 0.03613592305076781
+      },
+      "violations_per_requested": {
+        "mean": 0.17552083333333335,
+        "ci95": 0.03613592305076781
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6807291666666666,
+        "ci95": 0.030402581036421236
+      },
+      "accepted_per_requested": {
+        "mean": 0.7015625,
+        "ci95": 0.029144316990802995
+      },
+      "violations_per_accepted": {
+        "mean": 0.029678457507404877,
+        "ci95": 0.014585066671252723
+      },
+      "violations_per_requested": {
+        "mean": 0.020833333333333332,
+        "ci95": 0.009959790820729437
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.45255689195747,
+        "ci95": 0.9457876533596904
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7734375,
+        "ci95": 0.03455807556825703
+      },
+      "accepted_per_requested": {
+        "mean": 0.790625,
+        "ci95": 0.032871964986940956
+      },
+      "violations_per_accepted": {
+        "mean": 0.024071414497973422,
+        "ci95": 0.008872173990381638
+      },
+      "violations_per_requested": {
+        "mean": 0.0171875,
+        "ci95": 0.006281299528007601
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.56798594468205,
+        "ci95": 1.3198854141954721
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6572916666666668,
+        "ci95": 0.03805006758580209
+      },
+      "accepted_per_requested": {
+        "mean": 0.6578125,
+        "ci95": 0.03793114428649512
+      },
+      "violations_per_accepted": {
+        "mean": 0.0010416666666666667,
+        "ci95": 0.0020416666666666665
+      },
+      "violations_per_requested": {
+        "mean": 0.0005208333333333333,
+        "ci95": 0.0010208333333333332
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.31370199217457,
+        "ci95": 1.0224636028370395
+      }
+    }
+  },
+  "gain65_matched": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.8244791666666667,
+        "ci95": 0.03613592305076781
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.17552083333333335,
+        "ci95": 0.03613592305076781
+      },
+      "violations_per_requested": {
+        "mean": 0.17552083333333335,
+        "ci95": 0.03613592305076781
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.7302083333333333,
+        "ci95": 0.02973687608680929
+      },
+      "accepted_per_requested": {
+        "mean": 0.7765625,
+        "ci95": 0.026320826420100498
+      },
+      "violations_per_accepted": {
+        "mean": 0.06057842500421835,
+        "ci95": 0.01902784046411533
+      },
+      "violations_per_requested": {
+        "mean": 0.04635416666666666,
+        "ci95": 0.014454569992292941
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 78.98768393759278,
+        "ci95": 1.1319722891370851
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.8067708333333332,
+        "ci95": 0.03594706761285377
+      },
+      "accepted_per_requested": {
+        "mean": 0.8307291666666667,
+        "ci95": 0.03345646224820568
+      },
+      "violations_per_accepted": {
+        "mean": 0.03197207775370634,
+        "ci95": 0.009977586267234098
+      },
+      "violations_per_requested": {
+        "mean": 0.023958333333333335,
+        "ci95": 0.00751737175910284
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 82.3337912563625,
+        "ci95": 1.4928431927757766
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6953125,
+        "ci95": 0.04249473155222717
+      },
+      "accepted_per_requested": {
+        "mean": 0.6973958333333334,
+        "ci95": 0.0420491175997723
+      },
+      "violations_per_accepted": {
+        "mean": 0.004068627450980392,
+        "ci95": 0.003977326255673919
+      },
+      "violations_per_requested": {
+        "mean": 0.0020833333333333333,
+        "ci95": 0.0020025256556175427
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 78.7959181914915,
+        "ci95": 1.3635104359981798
+      }
+    }
+  },
+  "gain195_unmodeled": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.7359375,
+        "ci95": 0.03344384297133975
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.2640625,
+        "ci95": 0.03344384297133975
+      },
+      "violations_per_requested": {
+        "mean": 0.2640625,
+        "ci95": 0.03344384297133975
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6770833333333333,
+        "ci95": 0.03103999761887923
+      },
+      "accepted_per_requested": {
+        "mean": 0.7015625,
+        "ci95": 0.029144316990802995
+      },
+      "violations_per_accepted": {
+        "mean": 0.0355816392929396,
+        "ci95": 0.015602440356752775
+      },
+      "violations_per_requested": {
+        "mean": 0.024479166666666666,
+        "ci95": 0.010545831832950629
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.45255689195747,
+        "ci95": 0.9457876533596904
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7208333333333334,
+        "ci95": 0.03364694768634437
+      },
+      "accepted_per_requested": {
+        "mean": 0.790625,
+        "ci95": 0.032871964986940956
+      },
+      "violations_per_accepted": {
+        "mean": 0.0888376723493748,
+        "ci95": 0.017062892235812036
+      },
+      "violations_per_requested": {
+        "mean": 0.06979166666666667,
+        "ci95": 0.014941452047095962
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.56798594468205,
+        "ci95": 1.3198854141954721
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.646875,
+        "ci95": 0.037827542529280174
+      },
+      "accepted_per_requested": {
+        "mean": 0.6578125,
+        "ci95": 0.03793114428649512
+      },
+      "violations_per_accepted": {
+        "mean": 0.01654169891640867,
+        "ci95": 0.007943837796521067
+      },
+      "violations_per_requested": {
+        "mean": 0.0109375,
+        "ci95": 0.005385845757171494
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.31370199217457,
+        "ci95": 1.0224636028370395
+      }
+    }
+  },
+  "gain195_matched": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.7359375,
+        "ci95": 0.03344384297133975
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.2640625,
+        "ci95": 0.03344384297133975
+      },
+      "violations_per_requested": {
+        "mean": 0.2640625,
+        "ci95": 0.03344384297133975
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6338541666666666,
+        "ci95": 0.03227974557074709
+      },
+      "accepted_per_requested": {
+        "mean": 0.6479166666666666,
+        "ci95": 0.031087558111549368
+      },
+      "violations_per_accepted": {
+        "mean": 0.022560369036278477,
+        "ci95": 0.013302707082671263
+      },
+      "violations_per_requested": {
+        "mean": 0.0140625,
+        "ci95": 0.007949766676843082
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 76.96962704594563,
+        "ci95": 0.9312395284734094
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7182291666666667,
+        "ci95": 0.03268745629990651
+      },
+      "accepted_per_requested": {
+        "mean": 0.740625,
+        "ci95": 0.031157916016403154
+      },
+      "violations_per_accepted": {
+        "mean": 0.032689232690683925,
+        "ci95": 0.00964573755200774
+      },
+      "violations_per_requested": {
+        "mean": 0.02239583333333333,
+        "ci95": 0.006487908242780332
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 78.79098992902466,
+        "ci95": 1.1437081417006845
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6197916666666667,
+        "ci95": 0.035388806055837274
+      },
+      "accepted_per_requested": {
+        "mean": 0.6203125,
+        "ci95": 0.03528783335617144
+      },
+      "violations_per_accepted": {
+        "mean": 0.0010416666666666667,
+        "ci95": 0.0020416666666666665
+      },
+      "violations_per_requested": {
+        "mean": 0.0005208333333333333,
+        "ci95": 0.0010208333333333332
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 76.43369612918357,
+        "ci95": 0.8021156563774675
+      }
+    }
+  },
+  "gamma24_unmodeled": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.7296875,
+        "ci95": 0.032647075975531244
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.2703125,
+        "ci95": 0.032647075975531244
+      },
+      "violations_per_requested": {
+        "mean": 0.2703125,
+        "ci95": 0.032647075975531244
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6760416666666667,
+        "ci95": 0.03105614237844713
+      },
+      "accepted_per_requested": {
+        "mean": 0.7015625,
+        "ci95": 0.029144316990802995
+      },
+      "violations_per_accepted": {
+        "mean": 0.03721854405484436,
+        "ci95": 0.015596179649577055
+      },
+      "violations_per_requested": {
+        "mean": 0.025520833333333333,
+        "ci95": 0.010525799366883479
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.45255689195747,
+        "ci95": 0.9457876533596904
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7171875,
+        "ci95": 0.03315068224947771
+      },
+      "accepted_per_requested": {
+        "mean": 0.790625,
+        "ci95": 0.032871964986940956
+      },
+      "violations_per_accepted": {
+        "mean": 0.0927497551337402,
+        "ci95": 0.017613175062270562
+      },
+      "violations_per_requested": {
+        "mean": 0.0734375,
+        "ci95": 0.015595883384487898
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.56798594468205,
+        "ci95": 1.3198854141954721
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6442708333333333,
+        "ci95": 0.03740585866933259
+      },
+      "accepted_per_requested": {
+        "mean": 0.6578125,
+        "ci95": 0.03793114428649512
+      },
+      "violations_per_accepted": {
+        "mean": 0.019828134702844454,
+        "ci95": 0.008508303498013153
+      },
+      "violations_per_requested": {
+        "mean": 0.013541666666666665,
+        "ci95": 0.0059502135520541795
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.31370199217457,
+        "ci95": 1.0224636028370395
+      }
+    }
+  },
+  "gamma24_matched": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.7296875,
+        "ci95": 0.032647075975531244
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.2703125,
+        "ci95": 0.032647075975531244
+      },
+      "violations_per_requested": {
+        "mean": 0.2703125,
+        "ci95": 0.032647075975531244
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6244791666666667,
+        "ci95": 0.030869326889442265
+      },
+      "accepted_per_requested": {
+        "mean": 0.6369791666666667,
+        "ci95": 0.02970913842403348
+      },
+      "violations_per_accepted": {
+        "mean": 0.020584400764354326,
+        "ci95": 0.0123092636219074
+      },
+      "violations_per_requested": {
+        "mean": 0.0125,
+        "ci95": 0.0071762275544187465
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 76.6882999933155,
+        "ci95": 0.8655451811912693
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7151041666666667,
+        "ci95": 0.03275840477595315
+      },
+      "accepted_per_requested": {
+        "mean": 0.7359375,
+        "ci95": 0.0313257512786179
+      },
+      "violations_per_accepted": {
+        "mean": 0.030789889719843276,
+        "ci95": 0.00931316852939879
+      },
+      "violations_per_requested": {
+        "mean": 0.020833333333333332,
+        "ci95": 0.006163643916476188
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 78.72733088960736,
+        "ci95": 1.1538544401287143
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6145833333333334,
+        "ci95": 0.03479108712471154
+      },
+      "accepted_per_requested": {
+        "mean": 0.6151041666666666,
+        "ci95": 0.03469217714694694
+      },
+      "violations_per_accepted": {
+        "mean": 0.0010416666666666667,
+        "ci95": 0.0020416666666666665
+      },
+      "violations_per_requested": {
+        "mean": 0.0005208333333333333,
+        "ci95": 0.0010208333333333332
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 76.42436242760385,
+        "ci95": 0.7459857714049197
+      }
+    }
+  },
+  "gamma32_unmodeled": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.8208333333333332,
+        "ci95": 0.03670690159183383
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.17916666666666664,
+        "ci95": 0.03670690159183384
+      },
+      "violations_per_requested": {
+        "mean": 0.17916666666666664,
+        "ci95": 0.03670690159183384
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6791666666666666,
+        "ci95": 0.030522313780859914
+      },
+      "accepted_per_requested": {
+        "mean": 0.7015625,
+        "ci95": 0.029144316990802995
+      },
+      "violations_per_accepted": {
+        "mean": 0.03194152940282972,
+        "ci95": 0.014962631534620052
+      },
+      "violations_per_requested": {
+        "mean": 0.02239583333333333,
+        "ci95": 0.010266959818527594
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.45255689195747,
+        "ci95": 0.9457876533596904
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7713541666666666,
+        "ci95": 0.034896899505093074
+      },
+      "accepted_per_requested": {
+        "mean": 0.790625,
+        "ci95": 0.032871964986940956
+      },
+      "violations_per_accepted": {
+        "mean": 0.027126970053528977,
+        "ci95": 0.009165999478856705
+      },
+      "violations_per_requested": {
+        "mean": 0.01927083333333333,
+        "ci95": 0.006487908242780332
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.56798594468205,
+        "ci95": 1.3198854141954721
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6567708333333334,
+        "ci95": 0.03825113002832848
+      },
+      "accepted_per_requested": {
+        "mean": 0.6578125,
+        "ci95": 0.03793114428649512
+      },
+      "violations_per_accepted": {
+        "mean": 0.002430555555555555,
+        "ci95": 0.003382039477289044
+      },
+      "violations_per_requested": {
+        "mean": 0.0010416666666666667,
+        "ci95": 0.0014345100532331598
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.31370199217457,
+        "ci95": 1.0224636028370395
+      }
+    }
+  },
+  "gamma32_matched": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.8208333333333332,
+        "ci95": 0.03670690159183383
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.17916666666666664,
+        "ci95": 0.03670690159183384
+      },
+      "violations_per_requested": {
+        "mean": 0.17916666666666664,
+        "ci95": 0.03670690159183384
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.7151041666666667,
+        "ci95": 0.030454602430561892
+      },
+      "accepted_per_requested": {
+        "mean": 0.7494791666666667,
+        "ci95": 0.027698086185359003
+      },
+      "violations_per_accepted": {
+        "mean": 0.04697560521544234,
+        "ci95": 0.01697643011143563
+      },
+      "violations_per_requested": {
+        "mean": 0.034375,
+        "ci95": 0.012221970393614567
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 78.53924588009158,
+        "ci95": 1.1001902817398277
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.8010416666666667,
+        "ci95": 0.03602715922262817
+      },
+      "accepted_per_requested": {
+        "mean": 0.8260416666666666,
+        "ci95": 0.03347006207612629
+      },
+      "violations_per_accepted": {
+        "mean": 0.03357352546301682,
+        "ci95": 0.009915595999872934
+      },
+      "violations_per_requested": {
+        "mean": 0.025,
+        "ci95": 0.00749276491154571
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 82.0597621780005,
+        "ci95": 1.487384101647579
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6859375,
+        "ci95": 0.041599998814030696
+      },
+      "accepted_per_requested": {
+        "mean": 0.6885416666666667,
+        "ci95": 0.040961704858852505
+      },
+      "violations_per_accepted": {
+        "mean": 0.00545751633986928,
+        "ci95": 0.00476235640552762
+      },
+      "violations_per_requested": {
+        "mean": 0.0026041666666666665,
+        "ci95": 0.002224113421479079
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 78.3403781510702,
+        "ci95": 1.3107664643847197
+      }
+    }
+  },
+  "exponent0_unmodeled": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.8260416666666668,
+        "ci95": 0.03616748544397807
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.17395833333333335,
+        "ci95": 0.036167485443978076
+      },
+      "violations_per_requested": {
+        "mean": 0.17395833333333335,
+        "ci95": 0.036167485443978076
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6807291666666666,
+        "ci95": 0.030402581036421236
+      },
+      "accepted_per_requested": {
+        "mean": 0.7015625,
+        "ci95": 0.029144316990802995
+      },
+      "violations_per_accepted": {
+        "mean": 0.029678457507404877,
+        "ci95": 0.014585066671252723
+      },
+      "violations_per_requested": {
+        "mean": 0.020833333333333332,
+        "ci95": 0.009959790820729437
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.45255689195747,
+        "ci95": 0.9457876533596904
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7744791666666667,
+        "ci95": 0.03418504051788169
+      },
+      "accepted_per_requested": {
+        "mean": 0.790625,
+        "ci95": 0.032871964986940956
+      },
+      "violations_per_accepted": {
+        "mean": 0.022153800861609785,
+        "ci95": 0.008418977852886877
+      },
+      "violations_per_requested": {
+        "mean": 0.01614583333333333,
+        "ci95": 0.006076349507607968
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.56798594468205,
+        "ci95": 1.3198854141954721
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6572916666666668,
+        "ci95": 0.03805006758580209
+      },
+      "accepted_per_requested": {
+        "mean": 0.6578125,
+        "ci95": 0.03793114428649512
+      },
+      "violations_per_accepted": {
+        "mean": 0.0010416666666666667,
+        "ci95": 0.0020416666666666665
+      },
+      "violations_per_requested": {
+        "mean": 0.0005208333333333333,
+        "ci95": 0.0010208333333333332
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.31370199217457,
+        "ci95": 1.0224636028370395
+      }
+    }
+  },
+  "exponent0_matched": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.8260416666666668,
+        "ci95": 0.03616748544397807
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.17395833333333335,
+        "ci95": 0.036167485443978076
+      },
+      "violations_per_requested": {
+        "mean": 0.17395833333333335,
+        "ci95": 0.036167485443978076
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.74375,
+        "ci95": 0.02902299000213199
+      },
+      "accepted_per_requested": {
+        "mean": 0.7958333333333334,
+        "ci95": 0.024935475804293325
+      },
+      "violations_per_accepted": {
+        "mean": 0.06572609722840238,
+        "ci95": 0.020458797730414136
+      },
+      "violations_per_requested": {
+        "mean": 0.05208333333333333,
+        "ci95": 0.016210110079094814
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 79.72600756912911,
+        "ci95": 1.144374649164341
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.8114583333333332,
+        "ci95": 0.03546625313785679
+      },
+      "accepted_per_requested": {
+        "mean": 0.8348958333333334,
+        "ci95": 0.03314272299743338
+      },
+      "violations_per_accepted": {
+        "mean": 0.030673724082094157,
+        "ci95": 0.011173701408056484
+      },
+      "violations_per_requested": {
+        "mean": 0.0234375,
+        "ci95": 0.007936481074616737
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 82.48999256688725,
+        "ci95": 1.5006103175476544
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.7026041666666666,
+        "ci95": 0.043698253944650704
+      },
+      "accepted_per_requested": {
+        "mean": 0.7046875,
+        "ci95": 0.04336979350746436
+      },
+      "violations_per_accepted": {
+        "mean": 0.0037622549019607843,
+        "ci95": 0.0037172441066844007
+      },
+      "violations_per_requested": {
+        "mean": 0.0020833333333333333,
+        "ci95": 0.0020025256556175427
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 79.18206216499176,
+        "ci95": 1.4251957590640214
+      }
+    }
+  },
+  "exponent28_unmodeled": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.659375,
+        "ci95": 0.030569816667819234
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.340625,
+        "ci95": 0.030569816667819234
+      },
+      "violations_per_requested": {
+        "mean": 0.340625,
+        "ci95": 0.030569816667819234
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6458333333333334,
+        "ci95": 0.030920776336998725
+      },
+      "accepted_per_requested": {
+        "mean": 0.7015625,
+        "ci95": 0.029144316990802995
+      },
+      "violations_per_accepted": {
+        "mean": 0.080730203905198,
+        "ci95": 0.018990911311660846
+      },
+      "violations_per_requested": {
+        "mean": 0.05572916666666666,
+        "ci95": 0.013151012958463883
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.45255689195747,
+        "ci95": 0.9457876533596904
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.6479166666666666,
+        "ci95": 0.03095147709882609
+      },
+      "accepted_per_requested": {
+        "mean": 0.790625,
+        "ci95": 0.032871964986940956
+      },
+      "violations_per_accepted": {
+        "mean": 0.17751040221920808,
+        "ci95": 0.023371249729246573
+      },
+      "violations_per_requested": {
+        "mean": 0.14270833333333335,
+        "ci95": 0.020636448895847908
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.56798594468205,
+        "ci95": 1.3198854141954721
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.5911458333333334,
+        "ci95": 0.034504594846667895
+      },
+      "accepted_per_requested": {
+        "mean": 0.6578125,
+        "ci95": 0.03793114428649512
+      },
+      "violations_per_accepted": {
+        "mean": 0.09639809438114645,
+        "ci95": 0.020916896135543896
+      },
+      "violations_per_requested": {
+        "mean": 0.06666666666666667,
+        "ci95": 0.015347349583576513
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.31370199217457,
+        "ci95": 1.0224636028370395
+      }
+    }
+  },
+  "exponent28_matched": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.659375,
+        "ci95": 0.030569816667819234
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.340625,
+        "ci95": 0.030569816667819234
+      },
+      "violations_per_requested": {
+        "mean": 0.340625,
+        "ci95": 0.030569816667819234
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.5776041666666667,
+        "ci95": 0.029657588566085472
+      },
+      "accepted_per_requested": {
+        "mean": 0.5859375,
+        "ci95": 0.029213033424514725
+      },
+      "violations_per_accepted": {
+        "mean": 0.014946648531207354,
+        "ci95": 0.00888627322547589
+      },
+      "violations_per_requested": {
+        "mean": 0.008333333333333333,
+        "ci95": 0.004905166053095328
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 75.46396230091555,
+        "ci95": 0.91416815908155
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.65,
+        "ci95": 0.030355902833707777
+      },
+      "accepted_per_requested": {
+        "mean": 0.6713541666666666,
+        "ci95": 0.030404316516909363
+      },
+      "violations_per_accepted": {
+        "mean": 0.032235244277136685,
+        "ci95": 0.010583456412127344
+      },
+      "violations_per_requested": {
+        "mean": 0.021354166666666664,
+        "ci95": 0.006966364446814193
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.25094657465857,
+        "ci95": 0.9688813286158665
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.5572916666666667,
+        "ci95": 0.03150818625069872
+      },
+      "accepted_per_requested": {
+        "mean": 0.5588541666666667,
+        "ci95": 0.03145182636967839
+      },
+      "violations_per_accepted": {
+        "mean": 0.002913324420677362,
+        "ci95": 0.003306850336548793
+      },
+      "violations_per_requested": {
+        "mean": 0.0015625,
+        "ci95": 0.001745610264391132
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 75.41454595480373,
+        "ci95": 0.7676676835005991
+      }
+    }
+  },
+  "floor0_unmodeled": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.8182291666666668,
+        "ci95": 0.03641374752648088
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.18177083333333333,
+        "ci95": 0.03641374752648088
+      },
+      "violations_per_requested": {
+        "mean": 0.18177083333333333,
+        "ci95": 0.03641374752648088
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.6796875,
+        "ci95": 0.03045979968345703
+      },
+      "accepted_per_requested": {
+        "mean": 0.7015625,
+        "ci95": 0.029144316990802995
+      },
+      "violations_per_accepted": {
+        "mean": 0.03124708495838527,
+        "ci95": 0.01459046467632792
+      },
+      "violations_per_requested": {
+        "mean": 0.021875,
+        "ci95": 0.009957141587853541
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.45255689195747,
+        "ci95": 0.9457876533596904
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.7708333333333334,
+        "ci95": 0.0350178400384204
+      },
+      "accepted_per_requested": {
+        "mean": 0.790625,
+        "ci95": 0.032871964986940956
+      },
+      "violations_per_accepted": {
+        "mean": 0.027960303386862305,
+        "ci95": 0.009191560291493579
+      },
+      "violations_per_requested": {
+        "mean": 0.019791666666666662,
+        "ci95": 0.006492989227381459
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 80.56798594468205,
+        "ci95": 1.3198854141954721
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6567708333333334,
+        "ci95": 0.03825113002832848
+      },
+      "accepted_per_requested": {
+        "mean": 0.6578125,
+        "ci95": 0.03793114428649512
+      },
+      "violations_per_accepted": {
+        "mean": 0.002430555555555555,
+        "ci95": 0.003382039477289044
+      },
+      "violations_per_requested": {
+        "mean": 0.0010416666666666667,
+        "ci95": 0.0014345100532331598
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.31370199217457,
+        "ci95": 1.0224636028370395
+      }
+    }
+  },
+  "floor0_matched": {
+    "Fixed capability": {
+      "qualified_per_requested": {
+        "mean": 0.8182291666666668,
+        "ci95": 0.03641374752648088
+      },
+      "accepted_per_requested": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "violations_per_accepted": {
+        "mean": 0.18177083333333333,
+        "ci95": 0.03641374752648088
+      },
+      "violations_per_requested": {
+        "mean": 0.18177083333333333,
+        "ci95": 0.03641374752648088
+      },
+      "total_tardiness_min": {
+        "mean": 0.07288462422482737,
+        "ci95": 0.14285386348066162
+      },
+      "makespan_min": {
+        "mean": 90.69497782796012,
+        "ci95": 0.7552084981298738
+      }
+    },
+    "Scalar health": {
+      "qualified_per_requested": {
+        "mean": 0.7052083333333334,
+        "ci95": 0.032249695740450286
+      },
+      "accepted_per_requested": {
+        "mean": 0.7348958333333334,
+        "ci95": 0.03079231282830349
+      },
+      "violations_per_accepted": {
+        "mean": 0.04015083677184902,
+        "ci95": 0.01654783127032588
+      },
+      "violations_per_requested": {
+        "mean": 0.0296875,
+        "ci95": 0.011997025304866694
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 78.31849000280857,
+        "ci95": 1.1233742690486832
+      }
+    },
+    "Physical point": {
+      "qualified_per_requested": {
+        "mean": 0.79375,
+        "ci95": 0.03573082802044647
+      },
+      "accepted_per_requested": {
+        "mean": 0.8197916666666666,
+        "ci95": 0.032704602840287304
+      },
+      "violations_per_accepted": {
+        "mean": 0.03560404042019586,
+        "ci95": 0.010357379997463405
+      },
+      "violations_per_requested": {
+        "mean": 0.026041666666666664,
+        "ci95": 0.007601133361251295
+      },
+      "total_tardiness_min": {
+        "mean": 0.016439519897701517,
+        "ci95": 0.03222145899949497
+      },
+      "makespan_min": {
+        "mean": 81.70423033847507,
+        "ci95": 1.4375776080187372
+      }
+    },
+    "Physical envelope": {
+      "qualified_per_requested": {
+        "mean": 0.6765625,
+        "ci95": 0.04058041065631064
+      },
+      "accepted_per_requested": {
+        "mean": 0.6791666666666667,
+        "ci95": 0.039955544037051545
+      },
+      "violations_per_accepted": {
+        "mean": 0.00545751633986928,
+        "ci95": 0.00476235640552762
+      },
+      "violations_per_requested": {
+        "mean": 0.0026041666666666665,
+        "ci95": 0.002224113421479079
+      },
+      "total_tardiness_min": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "makespan_min": {
+        "mean": 77.9623179794658,
+        "ci95": 1.227068739614442
+      }
+    }
+  }
+}
